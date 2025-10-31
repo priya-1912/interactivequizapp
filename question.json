@@ -1,0 +1,28 @@
+{
+  "easy": [
+    {
+      "question": "What does HTML stand for?",
+      "options": ["Hyper Text Markup Language", "High Text Machine Language", "Hyperlink Text Management Language", "Home Tool Markup Language"],
+      "answer": "Hyper Text Markup Language"
+    },
+    {
+      "question": "Which tag is used to define a paragraph in HTML?",
+      "options": ["<para>", "<p>", "<paragraph>", "<text>"],
+      "answer": "<p>"
+    }
+  ],
+  "medium": [
+    {
+      "question": "Which CSS property is used to change text color?",
+      "options": ["font-style", "text-color", "color", "font-color"],
+      "answer": "color"
+    }
+  ],
+  "hard": [
+    {
+      "question": "Which of the following is not a JavaScript data type?",
+      "options": ["Undefined", "Boolean", "Float", "String"],
+      "answer": "Float"
+    }
+  ]
+}
